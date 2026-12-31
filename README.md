@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="JusticeLedger logo" width="420">
+</p>
+
 <<<<<<< HEAD
 # National Digital Evidence Portal (NDEP) - JusticeLedger AI
 
